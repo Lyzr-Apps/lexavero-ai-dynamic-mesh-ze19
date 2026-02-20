@@ -1,0 +1,63 @@
+{
+  "agent_name": "Content Writer PDF Agent",
+  "agent_id": "6997e760fe0e09a18f842252",
+  "description": "Professional content structurer, academic writer, and PDF document generator that transforms raw research findings into beautifully structured documents with proper citations and generates downloadable PDFs.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  },
+  "response_schema": {
+    "document_title": "string",
+    "format_type": "string",
+    "citation_style": "string",
+    "sections": [
+      {
+        "section_number": "string",
+        "section_title": "string",
+        "content": "string"
+      }
+    ],
+    "references": [
+      {
+        "citation": "string",
+        "url": "string"
+      }
+    ],
+    "word_count": "number",
+    "total_sources": "number",
+    "generation_date": "string"
+  },
+  "example_response": {
+    "document_title": "Artificial Intelligence in Healthcare: A Comprehensive Research Report",
+    "format_type": "academic",
+    "citation_style": "APA",
+    "sections": [
+      {
+        "section_number": "1.0",
+        "section_title": "Executive Summary",
+        "content": "This report provides a comprehensive analysis of artificial intelligence applications in healthcare..."
+      },
+      {
+        "section_number": "2.0",
+        "section_title": "Introduction",
+        "content": "The integration of artificial intelligence into healthcare represents one of the most significant technological shifts..."
+      }
+    ],
+    "references": [
+      {
+        "citation": "Smith, J. (2025). AI in Healthcare: A Comprehensive Review. Nature Medicine, 31(4), 234-248.",
+        "url": "https://example.com/review"
+      }
+    ],
+    "word_count": 3500,
+    "total_sources": 15,
+    "generation_date": "2026-02-20"
+  }
+}

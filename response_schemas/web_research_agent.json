@@ -1,0 +1,88 @@
+{
+  "agent_name": "Web Research Agent",
+  "agent_id": "6997e760ffdddd474dec1193",
+  "description": "Expert internet researcher that searches multiple sources, extracts high-quality information, removes duplicates, and returns structured research findings with proper source citations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "topic": "string",
+    "executive_summary": "string",
+    "key_findings": [
+      {
+        "finding": "string",
+        "source_title": "string",
+        "source_url": "string",
+        "reliability": "string"
+      }
+    ],
+    "statistics": [
+      {
+        "stat": "string",
+        "source": "string"
+      }
+    ],
+    "case_studies": [
+      {
+        "title": "string",
+        "summary": "string",
+        "source": "string"
+      }
+    ],
+    "sources": [
+      {
+        "title": "string",
+        "url": "string",
+        "author": "string",
+        "date": "string",
+        "type": "string"
+      }
+    ],
+    "pros_and_cons": {
+      "pros": ["string"],
+      "cons": ["string"]
+    },
+    "future_scope": "string",
+    "research_gaps": ["string"]
+  },
+  "example_response": {
+    "topic": "Artificial Intelligence in Healthcare",
+    "executive_summary": "AI is transforming healthcare through diagnostics, drug discovery, and personalized medicine...",
+    "key_findings": [
+      {
+        "finding": "AI diagnostic tools achieve 94% accuracy in detecting certain cancers",
+        "source_title": "Nature Medicine Study 2025",
+        "source_url": "https://nature.com/articles/example",
+        "reliability": "high"
+      }
+    ],
+    "statistics": [
+      {
+        "stat": "Global AI in healthcare market projected to reach $187B by 2030",
+        "source": "Grand View Research"
+      }
+    ],
+    "case_studies": [
+      {
+        "title": "Mayo Clinic AI Deployment",
+        "summary": "Mayo Clinic implemented AI-powered radiology screening reducing diagnosis time by 60%",
+        "source": "https://mayoclinic.org/ai-case-study"
+      }
+    ],
+    "sources": [
+      {
+        "title": "AI in Healthcare: A Comprehensive Review",
+        "url": "https://example.com/review",
+        "author": "Dr. Jane Smith",
+        "date": "2025-06-15",
+        "type": "peer-reviewed journal"
+      }
+    ],
+    "pros_and_cons": {
+      "pros": ["Improved diagnostic accuracy", "Faster drug discovery"],
+      "cons": ["Data privacy concerns", "High implementation costs"]
+    },
+    "future_scope": "AI integration with genomics and wearable devices will enable truly personalized medicine by 2030",
+    "research_gaps": ["Long-term patient outcomes with AI-assisted treatment", "AI bias in underrepresented populations"]
+  }
+}

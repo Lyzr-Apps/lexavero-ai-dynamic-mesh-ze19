@@ -1,0 +1,82 @@
+{
+  "agent_name": "Research Manager Agent",
+  "agent_id": "6997e775b7c40f3363d6e0aa",
+  "description": "Research project manager and orchestration coordinator that manages the complete research-to-PDF pipeline by coordinating the Web Research Agent and Content Writer PDF Agent.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "topic": "string",
+    "research_summary": "string",
+    "document_title": "string",
+    "format_used": "string",
+    "citation_style": "string",
+    "total_sources": "number",
+    "word_count": "number",
+    "quality_score": "number",
+    "sections_generated": [
+      {
+        "section_number": "string",
+        "section_title": "string",
+        "content": "string"
+      }
+    ],
+    "references": [
+      {
+        "citation": "string",
+        "url": "string"
+      }
+    ],
+    "key_findings": [
+      "string"
+    ],
+    "research_metrics": {
+      "sources_consulted": "number",
+      "facts_verified": "number",
+      "duplicates_removed": "number",
+      "processing_steps": "number"
+    }
+  },
+  "example_response": {
+    "status": "sample string",
+    "topic": "sample string",
+    "research_summary": "sample string",
+    "document_title": "sample string",
+    "format_used": "sample string",
+    "citation_style": "sample string",
+    "total_sources": 0,
+    "word_count": 0,
+    "quality_score": 0,
+    "sections_generated": [
+      {
+        "section_number": "sample string",
+        "section_title": "sample string",
+        "content": "sample string"
+      }
+    ],
+    "references": [
+      {
+        "citation": "sample string",
+        "url": "sample string"
+      }
+    ],
+    "key_findings": [
+      "sample string"
+    ],
+    "research_metrics": {
+      "sources_consulted": 0,
+      "facts_verified": 0,
+      "duplicates_removed": 0,
+      "processing_steps": 0
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

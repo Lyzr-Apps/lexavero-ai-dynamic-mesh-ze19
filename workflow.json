@@ -1,0 +1,78 @@
+{
+  "name": "Research2PDF AI",
+  "description": "AI-powered research engine that searches the internet, synthesizes information, and generates professional downloadable PDFs",
+  "pattern": "manager-subagent",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Research Topic & Preferences",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "research_manager",
+      "type": "Agent",
+      "label": "Research Manager Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997e775b7c40f3363d6e0aa"
+    },
+    {
+      "id": "web_research_agent",
+      "type": "Agent",
+      "label": "Web Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997e760ffdddd474dec1193"
+    },
+    {
+      "id": "content_writer_pdf_agent",
+      "type": "Agent",
+      "label": "Content Writer & PDF Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997e760fe0e09a18f842252"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Research PDF Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "research_manager" },
+    { "source": "research_manager", "target": "web_research_agent" },
+    { "source": "research_manager", "target": "content_writer_pdf_agent" },
+    { "source": "web_research_agent", "target": "research_manager" },
+    { "source": "content_writer_pdf_agent", "target": "research_manager" },
+    { "source": "research_manager", "target": "output_node" }
+  ],
+  "agents": [
+    {
+      "agent_id": "6997e760ffdddd474dec1193",
+      "name": "Web Research Agent",
+      "role": "sub-agent",
+      "model": "perplexity/sonar-pro",
+      "provider": "perplexity",
+      "capabilities": ["web_search", "data_extraction"],
+      "file_output": false
+    },
+    {
+      "agent_id": "6997e760fe0e09a18f842252",
+      "name": "Content Writer PDF Agent",
+      "role": "sub-agent",
+      "model": "openai/gpt-4.1",
+      "provider": "openai",
+      "capabilities": ["content_writing", "pdf_generation"],
+      "file_output": true
+    },
+    {
+      "agent_id": "6997e775b7c40f3363d6e0aa",
+      "name": "Research Manager Agent",
+      "role": "manager",
+      "model": "openai/gpt-4.1",
+      "provider": "openai",
+      "capabilities": ["orchestration", "quality_control"],
+      "file_output": true,
+      "managed_agents": ["6997e760ffdddd474dec1193", "6997e760fe0e09a18f842252"]
+    }
+  ]
+}
